@@ -1,0 +1,79 @@
+.App {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 1rem;
+  color: white;
+  text-align: center;
+}
+
+.App-header h1 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.App-container {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.App-sidebar {
+  width: 350px;
+  background-color: #f5f5f5;
+  padding: 1rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.App-map {
+  flex: 1;
+  position: relative;
+}
+
+.radius-control {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.radius-control label {
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+.radius-control input {
+  padding: 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.error-message {
+  background-color: #fee;
+  color: #c33;
+  padding: 0.75rem;
+  border-radius: 4px;
+  border: 1px solid #fcc;
+}
+
+@media (max-width: 768px) {
+  .App-container {
+    flex-direction: column;
+  }
+  
+  .App-sidebar {
+    width: 100%;
+    max-height: 40vh;
+  }
+  
+  .App-map {
+    height: 60vh;
+  }
+}

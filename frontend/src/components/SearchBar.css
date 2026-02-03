@@ -1,0 +1,66 @@
+.SearchBar {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.SearchBar form {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.SearchBar input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.SearchBar input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.SearchBar button {
+  padding: 0.75rem 1.5rem;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.SearchBar button:hover:not(:disabled) {
+  background-color: #45a049;
+}
+
+.SearchBar button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.location-button {
+  width: 100%;
+  padding: 0.75rem;
+  background-color: #2196F3;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.location-button:hover:not(:disabled) {
+  background-color: #0b7dda;
+}
+
+.location-button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
